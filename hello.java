@@ -21,7 +21,7 @@ public static void main(String args[]){
         m1[i]=s.nextInt();
         m2[i]=s.nextInt();
         m3[i]=s.nextInt();
-        avg[i]=(m1[i]+m2[i]+m3[i])/3.0;
+        avg[i]=(m1[i]+m2[i]+m3[i])/3.0; ////hello this is tanzim
         if(avg[i]>top){
             top=avg[i];
             topIndex=i;
